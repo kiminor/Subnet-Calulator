@@ -1,0 +1,1 @@
+A beginner Python tool I built while learning IP addressing and subnetting which takes any IP/CIDR and works out the network address, broadcast address, and usable host range. Built to check my own manual subnetting math against real code.
